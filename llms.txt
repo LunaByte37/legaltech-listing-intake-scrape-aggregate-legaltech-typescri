@@ -1,0 +1,19 @@
+# legaltech-listing-intake-scrape-aggregate-legaltech-typescri
+
+> Aggregate legal-tech listings and schedule matter deadline follow-up with typed TypeScript.
+
+## What this repository proves
+
+User outcome: A typed workflow that turns source listings and matter deadlines into a queued follow-up decision.
+Use case: legal-tech intake
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc`
+
+Infrai capabilities used: web.search, web.scrape, queue.publish
+Runnable entry points: see README.md
+Verification sources: `src/legaltech_intake.test.ts`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
